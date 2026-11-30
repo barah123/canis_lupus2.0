@@ -19,12 +19,10 @@
 - [Contact](#contact)
 
 ---
-## Introduction (LIZ): 
-Bacterial communities inhabiting the skin, gastrointestinal tract, and our surrounding environment play important roles in human health, disease development, and the ecosystem. These microbial communities, collectively referred to as the microbiome, contribute to processes such as nutrient metabolism, immune system regulation, pathogen resistance, and maintenance of physiological homeostasis. Studying these communities allows researchers to characterize microbial diversity, investigate changes in community composition and understand interactions between microorganisms and their hosts (Gotschlich et al., 2019).
+## Introduction
+Bacterial communities inhabiting the skin, gastrointestinal tract, and our surrounding environment play important roles in human health, disease development, and the ecosystem. These microbial communities, collectively referred to as the microbiome, contribute to processes such as nutrient metabolism, immune system regulation, pathogen resistance, and maintenance of physiological homeostasis. Studying these communities allows researchers to characterize microbial diversity, investigate changes in community composition, and understand interactions between microorganisms and their hosts (Knight et al., 2018). Technological advancements in genomics and high-throughput sequencing technologies have substantially expanded our ability to characterize microbial communities without requiring the isolation and cultivation of individual microorganisms. In particular, sequencing of the bacterial 16S ribosomal RNA (rRNA) gene has become a widely used approach for profiling bacterial community composition and diversity across different environments and biological samples (Gotschlich et al., 2019).
 
-Technological advancements in genomics, and high-throughput sequencing technologies have substantially expanded our ability to characterize microbial communities without requiring the isolation and cultivation of individual microorganisms. In particular, sequencing of the bacterial 16S ribosomal RNA (rRNA) gene has become a widely used approach for profiling bacterial community composition and diversity across different environments and biological samples (Gotschlich et al., 2019).
-
-- Public Health Connection + Health Importance
+Microbiome research also has particular importance in public health because microorganisms living in and around the human body play essential roles in maintaining health, regulating biological processes, and influencing disease susceptibility (Hou et al., 2022). Studying microbial communities in the gut, skin, and other body sites helps researchers understand how changes in microbial diversity and composition are associated with health conditions. For example, alterations in the gut microbiome have been associated with inflammatory bowel disease, obesity, type 2 diabetes, and other gastrointestinal and metabolic disorders (Hou et al., 2022; Shan et al., 2022). The microbiome also contributes to immune system development and regulation, helping protect against pathogens and maintain immune balance (Hou et al., 2022). Additionally, microorganisms can carry antimicrobial resistance (AMR) genes, making microbiome research relevant to understanding how resistance genes circulate and potentially contribute to the spread of resistant infections (Crits-Christoph et al., 2022). Beyond the gut, skin microbiome research provides insight into skin barrier function, inflammation, and conditions such as atopic dermatitis (Luger et al., 2021). Environmental microbiome research is also important because microbial communities contribute to nutrient cycling, soil health, and ecosystem stability (Sokol et al., 2022; Banerjee & van der Heijden, 2023). Collectively, understanding these microbial communities can help identify potential biomarkers of disease, improve our understanding of disease mechanisms, and inform the development of future prevention and treatment strategies. Importantly, many reported relationships between microbiome composition and disease are associative, and further research is needed to establish causality (Shan et al., 2022).
   
 ### How is microbiome data analyzed? 
 Microbiome analysis involves experimental and computational steps, beginning with sample collection and ending with statistical interpretation of microbial community profiles. The selection of an appropriate sequencing approach depends on the research question, sample type, and level of microbial characterization required (Knight et al., 2018).
@@ -33,25 +31,17 @@ Microbiome analysis involves experimental and computational steps, beginning wit
 The first step involves collecting biological or environmental samples, such as stool, skin swabs, soil, or water. Microbial DNA is subsequently extracted from the samples to obtain genetic material for sequencing. Proper sample collection, storage, and DNA extraction are important because differences in sample handling and microbial cell disruption can introduce technical variation and influence the resulting microbial profiles (Liu et al., 2022).
 
 **Sequencing** \
-Several sequencing approaches are used to characterize microbial communities. 16S rRNA gene sequencing is commonly used to profile bacterial and archaeal community composition, while ITS sequencing is used to characterize fungal communities. Shotgun metagenomic sequencing analyzes total microbial DNA to identify microorganisms and assess their functional potential. In contrast, metatranscriptomic sequencing analyzes microbial RNA to investigate gene expression and understand which microbial functions are actively being performed within a community (Knight et al., 2018; Quince et al., 2017)
+Several sequencing approaches are used to characterize microbial communities. 16S rRNA gene sequencing is commonly used to profile bacterial and archaeal community composition, while ITS sequencing is used to characterize fungal communities. Shotgun metagenomic sequencing analyzes total microbial DNA to identify microorganisms and assess their functional potential. In contrast, metatranscriptomic sequencing analyzes microbial RNA to investigate gene expression and understand which microbial functions are actively being performed within a community (Knight et al., 2018; Quince et al., 2017).
 
 **Bioinformatics processing and taxonomic classification** \
-Following sequencing, the raw reads undergo quality control to remove low-quality sequences and potential contaminants. Sequences are then processed using bioinformatics tools to identify unique microbial sequence variants. These may be represented as amplicon sequence variants (ASVs) or operational taxonomic units (OTUs), depending on the analytical approach. The resulting sequences are compared against reference databases, such as SILVA, to assign taxonomic classifications ranging from phylum to genus and, where resolution permits, species (Callahan et al., 2016; Liu et al., 2022).
+Following sequencing, the raw reads undergo quality control to remove low-quality sequences and potential contaminants. Sequences are then processed using bioinformatics tools to identify unique microbial sequence variants. These may be represented as amplicon sequence variants (ASVs) or operational taxonomic units (OTUs), depending on the analytical approach. The resulting sequences are compared against reference databases, such as SILVA, to assign taxonomic classifications ranging from phylum to genus and, where resolution permits, species (Quast et al.2013, Callahan et al., 2016; Liu et al., 2022).
 
 **Statistical analysis and interpretation** \
-Once microbial sequences have been processed and classified, statistical analyses are performed to characterize microbial communities and investigate differences between sample groups. Researchers commonly examine alpha diversity, which describes microbial diversity within an individual sample, and beta diversity, which measures differences in microbial community composition between samples. Additional analyses may investigate the relative abundance of specific microbial taxa, identify differentially abundant microorganisms, and assess associations between microbial composition and clinical or environmental variables (Knight et al., 2018; Nearing et al., 2022)
+Once microbial sequences have been processed and classified, statistical analyses are performed to characterize microbial communities and investigate differences between sample groups. Researchers commonly examine alpha diversity, which describes microbial diversity within an individual sample, and beta diversity, which measures differences in microbial community composition between samples. Additional analyses may investigate the relative abundance of specific microbial taxa, identify differentially abundant microorganisms, and assess associations between microbial composition and clinical or environmental variables (Knight et al., 2018; Nearing et al., 2022).
 
+## Objective
 
-- Introduce Canis Lupus
- 
---- 
-# Canis Lupus Overview 
-A Shiny App that runs locally in your device and will analyze and visualize microbiome data. 
-
----
-## Objective 
-
-CanisLupus2.0 is a user-friendly, web-based tool designed for researchers and bioinformaticians to explore, analyze, and visualize microbiome datasets without needed coding experience. Built with R, Shiny, and phyloseq, this app allows users to upload their data and perform comprehensive analyses.
+Here, we introduce CanisLupus2.0, a locally running Shiny application designed to facilitate the analysis, exploration, and visualization of microbiome data. The application was developed in response to limitations encountered with existing microbiome analysis platforms, including inconsistent performance, accessibility issues, and challenges with reproducibility when using web-based tools. By running locally on a user's device, CanisLupus2.0 provides a more accessible and controlled environment for microbiome data analysis, reducing reliance on external servers and internet connectivity. The application aims to streamline common microbiome analysis workflows by bringing data processing, statistical analysis, and visualization into a single interface, making these capabilities more approachable for researchers with varying levels of computational experience. Canis Lupus was developed to provide a practical and user-friendly alternative for exploring microbiome datasets.
 
 ---
 ## Main Features <a name="features"></a>
@@ -164,6 +154,31 @@ If you use CanisLupus2.0 in your work, please cite the software release:
 > Appiah, P., Fadaq, A., Banda-Arnold, E., De Torres, C., Perez-Losada, M., Ortega-Santos, C., & Crandall, K. (2026). *CanisLupus 2.0: An Interactive R Shiny Application for Microbiome Data Analysis* (Version v2.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.21287079
 
 ---
+## Reference List
+
+Gotschlich, E. C., Colbert, R. A., & Gill, T. (2019). Methods in microbiome research: Past, present, and future. Best Practice & Research Clinical Rheumatology, 33(6), Article 101498. https://doi.org/10.1016/j.berh.2020.101498
+
+Banerjee, S., & van der Heijden, M. G. A. (2023). Soil microbiomes and one health. Nature Reviews Microbiology, 21, 6–20. https://doi.org/10.1038/s41579-022-00779-w
+
+Callahan, B. J., McMurdie, P. J., Rosen, M. J., Han, A. W., Johnson, A. J. A., & Holmes, S. P. (2016). DADA2: High-resolution sample inference from Illumina amplicon data. Nature Methods, 13(7), 581–583. https://doi.org/10.1038/nmeth.3869
+
+Crits-Christoph, A., Hallowell, H. A., Koutouvalis, K., & Suez, J. (2022). Good microbes, bad genes? The dissemination of antimicrobial resistance in the human microbiome. Gut Microbes, 14(1), 2055944. https://doi.org/10.1080/19490976.2022.2055944
+
+Hou, K., Wu, Z.-X., Chen, X.-Y., Wang, J.-Q., Zhang, D., Xiao, C., Zhu, D., Koya, J. B., Wei, L., Li, J., & Chen, Z.-S. (2022). Microbiota in health and diseases. Signal Transduction and Targeted Therapy, 7, Article 135. https://doi.org/10.1038/s41392-022-00974-4
+
+Knight, R., Vrbanac, A., Taylor, B. C., Aksenov, A., Callewaert, C., Debelius, J., Gonzalez, A., Kosciolek, T., McCall, L.-I., McDonald, D., Melnik, A. V., Morton, J. T., Navas, J., Quinn, R. A., Sanders, J. G., Swafford, A. D., Thompson, L. R., Tripathi, A., Xu, Z. Z., ... Dorrestein, P. C. (2018). Best practices for analysing microbiomes. Nature Reviews Microbiology, 16, 410–422. https://doi.org/10.1038/s41579-018-0029-9
+
+Luger, T., Amagai, M., Dreno, B., Dagnelie, M.-A., Liao, W., Kabashima, K., Schikowski, T., Proksch, E., Elias, P. M., Simon, M., Simpson, E., Grinich, E., & Schmuth, M. (2021). Atopic dermatitis: Role of the skin barrier, environment, microbiome, and therapeutic agents. Journal of Dermatological Science, 102(3), 142–157. https://doi.org/10.1016/j.jdermsci.2021.04.007
+
+Nearing, J. T., Douglas, G. M., Hayes, M. G., MacDonald, J., Desai, D. K., Allward, N., Jones, C. M. A., Wright, R. J., Dhanani, A. S., Comeau, A. M., & Langille, M. G. I. (2022). Microbiome differential abundance methods produce different results across 38 datasets. Nature Communications, 13, Article 342. https://doi.org/10.1038/s41467-022-28034-z
+
+Quince, C., Walker, A. W., Simpson, J. T., Loman, N. J., & Segata, N. (2017). Shotgun metagenomics, from sampling to analysis. Nature Biotechnology, 35, 833–844. https://doi.org/10.1038/nbt.3935
+
+Shan, Y., Lee, M., & Chang, E. B. (2022). The gut microbiome and inflammatory bowel diseases. Annual Review of Medicine, 73, 455–468. https://doi.org/10.1146/annurev-med-042320-021020
+
+Sokol, N. W., et al. (2022). Life and death in the soil microbiome: How ecological processes influence biogeochemistry. Nature Reviews Microbiology, 20, 415–430. https://doi.org/10.1038/s41579-022-00695-z
+
+Quast, C., Pruesse, E., Yilmaz, P., Gerken, J., Schweer, T., Yarza, P., Peplies, J., & Glöckner, F. O. (2013). The SILVA ribosomal RNA gene database project: Improved data processing and web-based tools. Nucleic Acids Research, 41(D1), D590–D596. https://doi.org/10.1093/nar/gks1219
 
 ## License <a name="license"></a>
 
