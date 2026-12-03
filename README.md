@@ -45,17 +45,6 @@ Here, we introduce CanisLupus2.0, a locally running Shiny application designed t
 
 ---
 ## Main Features <a name="features"></a>
-Need to rephrase all of this! 
-- **Two data types**: Amplicon (ASV/OTU table + taxonomy) or shotgun taxonomic profiles can be uploaded to be analyzed. 
-- **Preprocessing & QC**: Singleton removal and minimum-read-depth filtering (automatically skipped for relative-abundance profiles), with a sequencing-depth plot and downloadable dataset summary
-- **Visual Exploration**: The tool provides interactive bar plots, pie charts, rarefaction curves, phylogenetic trees, and metacoder heat trees
-- **Community Analysis**: Alpha/beta diversity, PERMANOVA, differential abundance, core microbiome, abundance heatmaps, and co-occurrence networks
-- **Repeated-measures aware**: Automatically switches to a Friedman test instead of Kruskal-Wallis when a complete blocked/repeated-measures design is detected
-- **User-Friendly UI**: Intuitive interface with themed styling
-- **Runs Locally**: No server upload required, so unpublished data stays on your machine
-- **Tested**: Automated `testthat` suite covering core helpers, run on every push via GitHub Actions
-
-Revised version: 
 
 - Supports two data types, allowing users to upload and analyze either amplicon data (ASV/OTU tables with taxonomy) or shotgun taxonomic profiles.
 - Performs preprocessing and quality control through singleton removal and minimum-read-depth filtering (automatically skipped for relative-abundance profiles), while providing a sequencing-depth plot and a downloadable dataset summary.
@@ -68,27 +57,14 @@ Revised version:
  
  --- 
 ## Recognition & Adoption (usage) <a name="recognition"></a> 
-One sentence giving context? 
-Awards: 
-- **1st Place, 2025 George Washington University Open Source Software Competition Awards**(link OSPO: https://ospo.gwu.edu/2025-student-open-source-awards-winners-0)
-  
-Conferences: 
-- **Conference presentation** at **ISMB 2026** (Intelligent Systems
-for Molecular Biology), Microbiome COSI track, hosted by the International Society for Computational Biology (ISCB) — Washington, .DC. (https://www.iscb.org/ismb2026/scientific-programme/posters)search for the title: B-192: CanisLupus2.0: An Open-Source Interactive Dashboard for Microbiome Data Analysis and Visualization
-
-- **Conference Presentation:Regular at Talk at 2026 George Washington University Open Source Conference**(letter and website for talk: https://ospo.gwu.edu/open-source-conference-2026)
-  
-- **Poster presentation at George Washington University,Milken school of Public Health Research Day,date and linK here:** Wednesday, April 15, 2026, page 40 (https://emma assets.s3.amazonaws.com/ufigb/95ecdd1aa0d7395d3e0a703b38f061d8/GWSPH_Research_Day_2026_Abstract_Booklet_Updated04102026.pdf)
-
-Revised Version: 
 
 CanisLupus2.0 has received recognition for its contributions to open-source scientific software and has been showcased at university, interdisciplinary, and international scientific conferences, reflecting its relevance at the intersection of bioinformatics, microbiome research, and open science. 
 
 Awards: 
-- First Place – 2025 George Washington University Student Open Source Awards, Graduate Track: CanisLupus2.0 earned the highest distinction in the graduate category of the George Washington University Open Source Project Awards, a university-wide competition organized by the Open Source Program Office (OSPO) and supported by the Alfred P. Sloan Foundation. This achievement recognizes excellence in open-source software development and highlights the project's contribution to making sophisticated microbiome data analysis more accessible, reproducible, and user-friendly for the broader scientific community.(link OSPO: https://ospo.gwu.edu/2025-student-open-source-awards-winners-0)
+- First Place – 2025 George Washington University Student Open Source Awards, Graduate Track: CanisLupus2.0 earned the highest distinction in the graduate category of the George Washington University Open Source Project Awards, a university-wide competition organized by the Open Source Program Office (OSPO) and supported by the Alfred P. Sloan Foundation. This achievement recognizes excellence in open-source software development and highlights the project's contribution to making sophisticated microbiome data analysis more accessible, reproducible, and user-friendly for the broader scientific community.(https://ospo.gwu.edu/2025-student-open-source-awards-winners-0)
 
 Conferences: 
-- International Poster Presentation – 34th Annual Conference on Intelligent Systems for Molecular Biology (ISMB 2026): CanisLupus2.0 was presented at the world's largest bioinformatics and computational biology conference, the flagship scientific meeting of the International Society for Computational Biology (ISCB), held July 12–16, 2026, in Washington, D.C. The conference brought together over 2,000 participants from around the world, including leading researchers, scientists, and developers. Featured within the specialized Microbiome Community of Special Interest (COSI) track, the presentation, titled “CanisLupus2.0: An Open-Source Interactive Dashboard for Microbiome Data Analysis and Visualization” (Poster B-192), showcased the platform on a premier international scientific stage, highlighting its contribution to advancing accessible, interactive, and reproducible microbiome research.(https://www.iscb.org/ismb2026/scientific-programme/posters)search for the title: B-192: CanisLupus2.0: An Open-Source Interactive Dashboard for Microbiome Data Analysis and Visualization
+- International Poster Presentation – 34th Annual Conference on Intelligent Systems for Molecular Biology (ISMB 2026): CanisLupus2.0 was presented at the world's largest bioinformatics and computational biology conference, the flagship scientific meeting of the International Society for Computational Biology (ISCB), held July 12–16, 2026, in Washington, D.C. The conference brought together over 2,000 participants from around the world, including leading researchers, scientists, and developers. Featured within the specialized Microbiome Community of Special Interest (COSI) track, the presentation, titled “CanisLupus2.0: An Open-Source Interactive Dashboard for Microbiome Data Analysis and Visualization” (Poster B-192), showcased the platform on a premier international scientific stage, highlighting its contribution to advancing accessible, interactive, and reproducible microbiome research.(https://www.iscb.org/ismb2026/scientific-programme/posters) Search for the title: B-192: CanisLupus2.0: An Open-Source Interactive Dashboard for Microbiome Data Analysis and Visualization
 
 - Oral Presentation – George Washington University Open Source Conference (OSCON 2026): CanisLupus2.0 was featured in a 15-minute regular-session oral presentation titled “CanisLupus2.0: Microbiome Analysis Dashboard” on March 23, 2026, at GW's second annual Open Source Conference in Washington, D.C. The presentation showcased the platform's application of open-source software to microbiome research and data analysis. (https://ospo.gwu.edu/open-source-conference-2026)
 
@@ -176,8 +152,8 @@ Revised Section:
 
 CanisLupus2.0 integrates a comprehensive suite of ecological, taxonomic, phylogenetic, and statistical methods within a single analytical framework, allowing researchers to investigate microbial community composition, diversity, structure, and associations across different experimental conditions.
 
-- Taxonomic Composition and Profiling: Explore microbial community composition through interactive stacked bar plots, pie charts, and metacoder heat trees, with customizable taxonomic resolution and metadata-based grouping.
-- Alpha Diversity Analysis: Characterize within-sample microbial richness, evenness, and diversity using seven ecological indices: Observed richness, Chao1, ACE, Shannon, Simpson, Inverse Simpson, and Fisher's alpha. Visualize diversity at the individual sample and group levels, assess sampling depth through rarefaction curves, and evaluate statistical differences using Kruskal–Wallis or Friedman tests, depending on the experimental design.
+- **Taxonomic Composition and Profiling** : Explore microbial community composition through interactive stacked bar plots, pie charts, and metacoder heat trees, with customizable taxonomic resolution and metadata-based grouping.
+- **Alpha Diversity Analysis**: Characterize within-sample microbial richness, evenness, and diversity using seven ecological indices: Observed richness, Chao1, ACE, Shannon, Simpson, Inverse Simpson, and Fisher's alpha. Visualize diversity at the individual sample and group levels, assess sampling depth through rarefaction curves, and evaluate statistical differences using Kruskal–Wallis or Friedman tests, depending on the experimental design.
 - Beta Diversity and Multivariate Analysis: Investigate between-sample variation in microbial community composition using Principal Coordinates Analysis (PCoA), Non-metric Multidimensional Scaling (NMDS), Redundancy Analysis (RDA), and Canonical Correspondence Analysis (CCA). Supported dissimilarity and distance metrics include Bray–Curtis, Jaccard, weighted and unweighted UniFrac, and Euclidean distance, with Permutational Multivariate Analysis of Variance (PERMANOVA) available for evaluating group-level differences in community composition.
 - Phylogenetic Analysis: Explore evolutionary relationships among microbial taxa through interactive phylogenetic tree visualizations, with support for rectangular, circular, fan, and radial layouts.
 - Core Microbiome Identification: Identify microbial taxa consistently present across samples using customizable abundance and prevalence thresholds, facilitating the characterization of shared microbial community members.
