@@ -174,6 +174,8 @@ These are the plots that will be created:
 
 Revised Section: 
 
+CanisLupus2.0 integrates a comprehensive suite of ecological, taxonomic, phylogenetic, and statistical methods within a single analytical framework, allowing researchers to investigate microbial community composition, diversity, structure, and associations across different experimental conditions.
+
 - Taxonomic Composition and Profiling: Explore microbial community composition through interactive stacked bar plots, pie charts, and metacoder heat trees, with customizable taxonomic resolution and metadata-based grouping.
 - Alpha Diversity Analysis: Characterize within-sample microbial richness, evenness, and diversity using seven ecological indices: Observed richness, Chao1, ACE, Shannon, Simpson, Inverse Simpson, and Fisher's alpha. Visualize diversity at the individual sample and group levels, assess sampling depth through rarefaction curves, and evaluate statistical differences using Kruskal–Wallis or Friedman tests, depending on the experimental design.
 - Beta Diversity and Multivariate Analysis: Investigate between-sample variation in microbial community composition using Principal Coordinates Analysis (PCoA), Non-metric Multidimensional Scaling (NMDS), Redundancy Analysis (RDA), and Canonical Correspondence Analysis (CCA). Supported dissimilarity and distance metrics include Bray–Curtis, Jaccard, weighted and unweighted UniFrac, and Euclidean distance, with Permutational Multivariate Analysis of Variance (PERMANOVA) available for evaluating group-level differences in community composition.
