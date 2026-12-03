@@ -139,28 +139,18 @@ These are the plots that will be created:
 ---
 
 ## Key Analyses <a name="key-analyses"></a>
-- **Taxonomic profiling**: interactive stacked bar plots, pie charts, and metacoder heat trees at user-selected taxonomic levels
-- **Alpha diversity**: Observed richness, Chao1, ACE, Shannon, Simpson, InvSimpson, and Fisher indices, with per-sample, by-group, and group-comparison (Kruskal-Wallis or Friedman) views
-- **Beta diversity**: PCoA, NMDS, RDA, and CCA ordination over Bray-Curtis, Jaccard, (weighted) UniFrac, or Euclidean distance, with PERMANOVA group testing
-- **Phylogenetics**: interactive phylogenetic tree viewer (rectangular, circular, fan, or radial layout)
-- **Core microbiome**: detection of taxa consistently present across samples at user-defined abundance and prevalence thresholds
-- **Networks & clustering**: CLR-normalised abundance heatmaps, hierarchical clustering/dendrograms, and taxon co-occurrence networks
-- **Differential abundance**: Kruskal-Wallis (or Friedman for repeated measures) per taxon with Benjamini-Hochberg correction, shown as volcano plots and results tables
-- **Data transformations**: CLR and compositional transformation views (ordination and distribution)
-
-Revised Section: 
 
 CanisLupus2.0 integrates a comprehensive suite of ecological, taxonomic, phylogenetic, and statistical methods within a single analytical framework, allowing researchers to investigate microbial community composition, diversity, structure, and associations across different experimental conditions.
 
 - **Taxonomic Composition and Profiling** : Explore microbial community composition through interactive stacked bar plots, pie charts, and metacoder heat trees, with customizable taxonomic resolution and metadata-based grouping.
 - **Alpha Diversity Analysis**: Characterize within-sample microbial richness, evenness, and diversity using seven ecological indices: Observed richness, Chao1, ACE, Shannon, Simpson, Inverse Simpson, and Fisher's alpha. Visualize diversity at the individual sample and group levels, assess sampling depth through rarefaction curves, and evaluate statistical differences using Kruskal–Wallis or Friedman tests, depending on the experimental design.
-- Beta Diversity and Multivariate Analysis: Investigate between-sample variation in microbial community composition using Principal Coordinates Analysis (PCoA), Non-metric Multidimensional Scaling (NMDS), Redundancy Analysis (RDA), and Canonical Correspondence Analysis (CCA). Supported dissimilarity and distance metrics include Bray–Curtis, Jaccard, weighted and unweighted UniFrac, and Euclidean distance, with Permutational Multivariate Analysis of Variance (PERMANOVA) available for evaluating group-level differences in community composition.
-- Phylogenetic Analysis: Explore evolutionary relationships among microbial taxa through interactive phylogenetic tree visualizations, with support for rectangular, circular, fan, and radial layouts.
-- Core Microbiome Identification: Identify microbial taxa consistently present across samples using customizable abundance and prevalence thresholds, facilitating the characterization of shared microbial community members.
-- Microbial Co-occurrence Networks and Hierarchical Clustering: Investigate microbial association patterns and community structure through taxon co-occurrence networks, centered log-ratio (CLR) transformed abundance heatmaps, hierarchical clustering, and dendrograms.
-- Differential Abundance Analysis: Identify microbial taxa exhibiting statistically significant abundance differences across experimental groups using taxon-level Kruskal–Wallis or Friedman tests, with Benjamini–Hochberg multiple-testing correction to control the false discovery rate (FDR). Results are presented through volcano plots and detailed statistical results tables.
-- Compositional Data Analysis and Transformation: Explore the compositional properties of microbiome datasets through centered log-ratio (CLR) and compositional transformations, supported by ordination and distribution visualizations.
-- Experimental Design-Aware Statistical Testing: Automatically distinguish between independent-group and complete blocked or repeated-measures designs, selecting the appropriate nonparametric statistical test (Kruskal–Wallis or Friedman) for applicable alpha diversity and differential abundance analyses.
+- B**eta Diversity and Multivariate Analysis** : Investigate between-sample variation in microbial community composition using Principal Coordinates Analysis (PCoA), Non-metric Multidimensional Scaling (NMDS), Redundancy Analysis (RDA), and Canonical Correspondence Analysis (CCA). Supported dissimilarity and distance metrics include Bray–Curtis, Jaccard, weighted and unweighted UniFrac, and Euclidean distance, with Permutational Multivariate Analysis of Variance (PERMANOVA) available for evaluating group-level differences in community composition.
+- **Phylogenetic Analysis**: Explore evolutionary relationships among microbial taxa through interactive phylogenetic tree visualizations, with support for rectangular, circular, fan, and radial layouts.
+- **Core Microbiome Identification** : Identify microbial taxa consistently present across samples using customizable abundance and prevalence thresholds, facilitating the characterization of shared microbial community members.
+- **Microbial Co-occurrence Networks and Hierarchical Clustering** : Investigate microbial association patterns and community structure through taxon co-occurrence networks, centered log-ratio (CLR) transformed abundance heatmaps, hierarchical clustering, and dendrograms.
+- **Differential Abundance Analysis** : Identify microbial taxa exhibiting statistically significant abundance differences across experimental groups using taxon-level Kruskal–Wallis or Friedman tests, with Benjamini–Hochberg multiple-testing correction to control the false discovery rate (FDR). Results are presented through volcano plots and detailed statistical results tables.
+- **Compositional Data Analysis and Transformation** : Explore the compositional properties of microbiome datasets through centered log-ratio (CLR) and compositional transformations, supported by ordination and distribution visualizations.
+- **Experimental Design-Aware Statistical Testing** : Automatically distinguish between independent-group and complete blocked or repeated-measures designs, selecting the appropriate nonparametric statistical test (Kruskal–Wallis or Friedman) for applicable alpha diversity and differential abundance analyses.
 ---
 
 ## How to Cite <a name="how-to-cite"></a>
