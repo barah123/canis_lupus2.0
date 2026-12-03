@@ -81,6 +81,7 @@ for Molecular Biology), Microbiome COSI track, hosted by the International Socie
 - **Poster presentation at George Washington University,Milken school of Public Health Research Day,date and linK here:** Wednesday, April 15, 2026, page 40 (https://emma assets.s3.amazonaws.com/ufigb/95ecdd1aa0d7395d3e0a703b38f061d8/GWSPH_Research_Day_2026_Abstract_Booklet_Updated04102026.pdf)
 
 Revised Version: 
+
 CanisLupus2.0 has received recognition for its contributions to open-source scientific software and has been showcased at university, interdisciplinary, and international scientific conferences, reflecting its relevance at the intersection of bioinformatics, microbiome research, and open science. 
 
 Awards: 
