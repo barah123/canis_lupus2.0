@@ -54,6 +54,15 @@ Need to rephrase all of this!
 - **User-Friendly UI**: Intuitive interface with themed styling
 - **Runs Locally**: No server upload required, so unpublished data stays on your machine
 - **Tested**: Automated `testthat` suite covering core helpers, run on every push via GitHub Actions
+Revised version: 
+- Supports two data types, allowing users to upload and analyze either amplicon data (ASV/OTU tables with taxonomy) or shotgun taxonomic profiles.
+- Performs preprocessing and quality control through singleton removal and minimum-read-depth filtering (automatically skipped for relative-abundance profiles), while providing a sequencing-depth plot and a downloadable dataset summary.
+- Enables interactive visual exploration through bar plots, pie charts, rarefaction curves, phylogenetic trees, and metacoder heat trees.
+- Provides comprehensive microbial community analysis, including alpha and beta diversity, PERMANOVA, differential abundance analysis, core microbiome analysis, abundance heatmaps, and co-occurrence networks.
+- Accounts for repeated-measures designs by automatically switching from the Kruskal–Wallis test to the Friedman test when a complete blocked or repeated-measures design is detected.
+- Offers a user-friendly interface with intuitive navigation and themed styling.
+- Runs entirely locally, eliminating the need for server uploads and ensuring unpublished data remains on the user's machine.
+- - Includes automated testing through a `testthat` suite that covers core helper functions and runs on every push via GitHub Actions.
  
  --- 
 ## Recognition & Adoption (usage) <a name="recognition"></a> 
