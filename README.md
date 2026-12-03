@@ -79,6 +79,19 @@ for Molecular Biology), Microbiome COSI track, hosted by the International Socie
 - **Conference Presentation:Regular at Talk at 2026 George Washington University Open Source Conference**(letter and website for talk: https://ospo.gwu.edu/open-source-conference-2026)
   
 - **Poster presentation at George Washington University,Milken school of Public Health Research Day,date and linK here:** Wednesday, April 15, 2026, page 40 (https://emma assets.s3.amazonaws.com/ufigb/95ecdd1aa0d7395d3e0a703b38f061d8/GWSPH_Research_Day_2026_Abstract_Booklet_Updated04102026.pdf)
+
+Revised Version: 
+
+Awards: 
+- First Place – 2025 George Washington University Student Open Source Awards (Graduate Track): CanisLupus2.0 received first place in the graduate category of the Open Source Project Awards, organized by the George Washington University Open Source Program Office (OSPO), recognizing its contribution to accessible, open-source microbiome data analysis and visualization. (link OSPO: https://ospo.gwu.edu/2025-student-open-source-awards-winners-0)
+
+Conferences: 
+- International Conference Poster Presentation – ISMB 2026: CanisLupus2.0 was presented at the 2026 Intelligent Systems for Molecular Biology (ISMB) conference in Washington, D.C., organized by the International Society for Computational Biology (ISCB), under the Microbiome Community of Special Interest (COSI) track. The presentation, titled “CanisLupus2.0: An Open-Source Interactive Dashboard for Microbiome Data Analysis and Visualization,” highlighted the platform's capabilities for accessible and interactive microbiome research. (https://www.iscb.org/ismb2026/scientific-programme/posters)search for the title: B-192: CanisLupus2.0: An Open-Source Interactive Dashboard for Microbiome Data Analysis and Visualization
+
+- Oral Presentation – George Washington University Open Source Conference (OSCON 2026): CanisLupus2.0 was featured in a 15-minute regular-session oral presentation titled “CanisLupus2.0: Microbiome Analysis Dashboard” on March 23, 2026, at GW's second annual Open Source Conference in Washington, D.C. The presentation showcased the platform's application of open-source software to microbiome research and data analysis. (https://ospo.gwu.edu/open-source-conference-2026)
+
+- Research Poster Presentation – George Washington University Milken Institute School of Public Health Research Day 2026: CanisLupus2.0 was presented at the annual Research Day on Wednesday, April 15, 2026, highlighting its relevance to microbiome research, computational biology, and public health. The project demonstrated how open-source analytical tools can facilitate accessible and reproducible microbiome data analysis. (https://emma assets.s3.amazonaws.com/ufigb/95ecdd1aa0d7395d3e0a703b38f061d8/GWSPH_Research_Day_2026_Abstract_Booklet_Updated04102026.pdf)
+
 ---
 ## How to Use <a name="how-to-use"></a>
 You can run the app via GitHub Actions ((see [`.github/workflows/r-tests.yml`](.github/workflows/r-tests.yml)): 
