@@ -145,7 +145,10 @@ users can explore its functionality before uploading their own data.
 
 `CanisLupus 2.0` has been used to analyze gut microbiome data for the Fit Gut
 Lab at George Washington University and formed the basis of the first
-author's (P.Y.A.) thesis research. The software received first place at the George Washington
+author's (P.Y.A.) thesis research, including exploratory analysis of the
+microbiome dataset underlying a submitted preprint on diet soda consumption
+and gut microbiome function [@appiah2026dietsoda]. The software received
+first place at the George Washington
 University Open Source Software Awards, was presented at the GW Open Source
 Program Office (OSPO) Conference in 2026, and was accepted as a poster
 presentation at the Intelligent Systems for Molecular Biology (ISMB) 2026
