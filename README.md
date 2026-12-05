@@ -166,6 +166,8 @@ Gotschlich, E. C., Colbert, R. A., & Gill, T. (2019). Methods in microbiome rese
 
 Banerjee, S., & van der Heijden, M. G. A. (2023). Soil microbiomes and one health. Nature Reviews Microbiology, 21, 6–20. https://doi.org/10.1038/s41579-022-00779-w
 
+Appiah, P. Y., Pérez-Losada, M., Sylvetsky, A. C., Crandall, K. A., & Ortega-Santos, C. P. (2026). Diet soda consumption is associated with shifts in gut microbiome function of overweight young women. medRxiv. https://doi.org/10.64898/2026.11.12.26367968
+
 Callahan, B. J., McMurdie, P. J., Rosen, M. J., Han, A. W., Johnson, A. J. A., & Holmes, S. P. (2016). DADA2: High-resolution sample inference from Illumina amplicon data. Nature Methods, 13(7), 581–583. https://doi.org/10.1038/nmeth.3869
 
 Crits-Christoph, A., Hallowell, H. A., Koutouvalis, K., & Suez, J. (2022). Good microbes, bad genes? The dissemination of antimicrobial resistance in the human microbiome. Gut Microbes, 14(1), 2055944. https://doi.org/10.1080/19490976.2022.2055944
