@@ -6,7 +6,7 @@
 
 ---
 
-## Table of Contents (NEEDS TO BE EDITED) 
+## Table of Contents
 - [Project Overview](#project-overview)
 - [Features](#features)
 - [How to Use](#how-to-use)
@@ -78,44 +78,45 @@ testthat::test_dir("tests/testthat")
 ```
 
 You can run the app locally through R: 
-1. Install R and the required libraries and packages 
-Packages Required:
-Install Bioconductor packages if not installed:
-install.packages("BiocManager")
-CRAN packages: 
-cran_packages <- c(
-  "shiny",
-  "microbiome",
-  "plotly",
-  "DT",
-  "vegan",
-  "ape",
-  "ggplot2",
-  "tidyverse",
-  "metacoder",
-  "networkD3",
-  "heatmaply",
-  "patchwork",
-  "RColorBrewer",
-  "viridis",
-  "igraph",
-  "cowplot",
-  "ggdendro",
-  "dendextend",
-  "reshape2",
-  "scales"
-)
+1. Install R and the required packages:
+   ```r
+   install.packages("BiocManager")
 
+   cran_packages <- c(
+     "shiny",
+     "plotly",
+     "DT",
+     "vegan",
+     "ape",
+     "ggplot2",
+     "tidyverse",
+     "metacoder",
+     "networkD3",
+     "heatmaply",
+     "patchwork",
+     "RColorBrewer",
+     "viridis",
+     "igraph",
+     "cowplot",
+     "ggdendro",
+     "dendextend",
+     "reshape2",
+     "scales"
+   )
+   install.packages(cran_packages)
+
+   bioc_packages <- c("phyloseq", "microbiome", "ggtree")
+   BiocManager::install(bioc_packages)
+   ```
 
 2. Open and run `app.R` — the Shiny app opens in your browser
-    
-3. Sample datasets can be downloaded from the Repository (UPLOAD Colorectal cancer DATA) 
-   
+
+3. Sample datasets bundled with the repository can be used to explore the app before uploading your own data:
+
 | Dataset | Folder | Data type | Notes |
 |---|---|---|---|
 | Human skin microbiome | `skin_data/` | Amplicon (ASV table) | Body-site comparison, used for validation |
 | Inflammatory bowel disease (IBD) | `IBD_data/` | Amplicon (ASV table) | Includes a phylogenetic tree |
-| Colorectal cancer vs. control / HMP body sites | `sample_data_shotgun/` | Shotgun (MetaPhlAn profiles) |  
 
 4. Upload data on the Data Upload & QC tab:
    - Upload data on its specific format option (ASV table, taxonomy table, metadata table, phylogenetic tree)
@@ -156,7 +157,7 @@ CanisLupus2.0 integrates a comprehensive suite of ecological, taxonomic, phyloge
 ## How to Cite <a name="how-to-cite"></a>
 If you use CanisLupus2.0 in your work, please cite the software release:
 
-> Appiah, P., Fadaq, A., Banda-Arnold, E., De Torres, C., Perez-Losada, M., Ortega-Santos, C., & Crandall, K. (2026). *CanisLupus 2.0: An Interactive R Shiny Application for Microbiome Data Analysis* (Version v2.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.21287079
+> Appiah, P. Y., Fadaq, A., De Torres Ensenat, C., Banda-Arnold, E., Pérez-Losada, M., Ortega-Santos, C. P., & Crandall, K. A. (2026). *CanisLupus 2.0: An Interactive R Shiny Application for Microbiome Data Analysis* (Version v2.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.21287079
 
 ---
 ## Reference List

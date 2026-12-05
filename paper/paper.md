@@ -11,25 +11,46 @@ authors:
   - name: Philip Y. Appiah
     orcid: 0009-0002-0706-2506
     affiliation: 1
+  - name: Alaa Fadaq
+    orcid: 0009-0008-2635-8912
+    affiliation: 1
+  - name: Clara De Torres Ensenat
+    orcid: 0009-0003-6851-0146
+    affiliation: 2
+  - name: Elizabeth Banda-Arnold
+    orcid: 0009-0002-5004-4944
+    affiliation: 1
+  - name: Marcos Pérez-Losada
+    orcid: 0000-0002-2585-4657
+    affiliation: 1
+  - name: Carmen P. Ortega-Santos
+    orcid: 0000-0002-0071-1190
+    affiliation: 2
+  - name: Keith A. Crandall
+    orcid: 0000-0002-0836-3389
+    affiliation: 1
 affiliations:
-  - name: Department of Biostatistics and Bioinformatics, George Washington University
+  - name: Department of Biostatistics and Bioinformatics, Computational Biology Institute, Milken Institute School of Public Health, The George Washington University, Washington, DC, 20052
     index: 1
+  - name: Department of Exercise and Nutrition Sciences, Milken Institute School of Public Health, The George Washington University, Washington, DC, 20052
+    index: 2
 date: 05 July 2026
 bibliography: paper.bib
 ---
 
 # Summary
 
-Microbiome research increasingly relies on amplicon sequencing data (e.g., 16S rRNA, ITS)
-to characterize microbial community composition and structure across sample groups.
-While this data type is common, downstream analysis typically requires combining
-multiple specialized R packages with substantial custom scripting, creating a
-barrier for researchers without a programming background. `CanisLupus 2.0` is an
-R Shiny web application that provides an integrated, no-code interface for a
-standard microbiome exploratory analysis workflow: users upload amplicon sequence
-variant (ASV) tables, taxonomy tables, sample metadata, and phylogenetic trees,
-and the application handles preprocessing and interactive visualization through
-a single dashboard.
+Microbiome research increasingly relies on amplicon sequencing (e.g., 16S rRNA, ITS)
+and shotgun metagenomic sequencing to characterize microbial community composition
+and structure across sample groups. While these data types are common, downstream
+analysis typically requires combining multiple specialized R packages with
+substantial custom scripting, creating a barrier for researchers without a
+programming background. `CanisLupus 2.0` is an R Shiny web application that
+provides an integrated, no-code interface for a standard microbiome exploratory
+analysis workflow: users upload amplicon sequence variant/OTU tables or shotgun
+taxonomic profiles, along with taxonomy tables, sample metadata, and phylogenetic
+trees, and the application handles preprocessing and interactive visualization
+through a single dashboard.
 
 # Statement of need
 
@@ -43,13 +64,17 @@ summaries alone) or require submitting data to a third-party server, raising dat
 privacy concerns for unpublished or sensitive datasets.
 
 `CanisLupus 2.0` addresses this gap by (1) supporting a broad set of standard
-exploratory analyses — preprocessing, taxonomic profiling, alpha and beta
-diversity, phylogenetic visualization, rarefaction, core microbiome
-identification, and correlation network analysis — in a single interface;
-(2) running locally or on a self-hosted server so data never needs to leave the
-user's institution; and (3) requiring no R programming knowledge to operate, while
-remaining fully open source so computationally inclined users can extend or audit
-the underlying methods.
+exploratory and statistical analyses — preprocessing, taxonomic profiling,
+alpha and beta diversity with PERMANOVA, differential abundance testing with
+false-discovery-rate correction, compositional data analysis, phylogenetic
+visualization, rarefaction, core microbiome identification, and co-occurrence
+network analysis — in a single interface, with automatic selection between
+independent-groups and repeated-measures statistical tests depending on the
+experimental design; (2) running entirely on the user's own device, with no
+server upload, so data never needs to leave the user's institution; and
+(3) requiring no R programming knowledge to operate, while remaining fully
+open source so computationally inclined users can extend or audit the
+underlying methods.
 
 # State of the field
 
@@ -65,9 +90,9 @@ familiarity with R's plotting and data-manipulation idioms. Web-based platforms
 (e.g., hosted microbiome analysis portals) lower this barrier but typically
 require uploading data to a third-party server and often expose only a
 constrained subset of possible analyses. `CanisLupus 2.0` differentiates itself
-by combining a broad set of standard exploratory analyses in a single
-self-hostable dashboard that requires no scripting, while remaining fully open
-source.
+by combining a broad set of standard exploratory and statistical analyses in
+a single locally-run dashboard that requires no scripting and no data
+upload, while remaining fully open source.
 
 # Functionality
 
@@ -76,31 +101,50 @@ and the `phyloseq` package [@mcmurdie2013phyloseq] as its core data structure,
 with phylogenetic handling via `ape` [@paradis2019ape] and `ggtree`
 [@yu2017ggtree], taxonomic visualization via `metacoder` [@foster2017metacoder],
 diversity statistics via `vegan` [@oksanen2013package], and general data
-manipulation via the `tidyverse` [@wickham2019tidyverse]. Key features include:
+manipulation via the `tidyverse` [@wickham2019tidyverse]. The application
+accepts either amplicon data (ASV/OTU tables with taxonomy) or shotgun
+taxonomic profiles, and adapts preprocessing automatically to the data type
+provided. Key features include:
 
-- **Data input and preprocessing**: upload of ASV tables, taxonomy tables, sample
-  metadata, and phylogenetic tree files.
+- **Data input and preprocessing**: upload of amplicon (ASV/OTU) or shotgun
+  taxonomic tables, taxonomy tables, sample metadata, and phylogenetic tree
+  files, with singleton removal and minimum-read-depth filtering (skipped
+  automatically for relative-abundance profiles), a sequencing-depth plot,
+  and a downloadable dataset summary.
 - **Taxonomic profiling**: interactive stacked bar plots, pie charts, and
-  heatmaps of community composition at user-selected taxonomic levels.
-- **Alpha diversity**: Shannon and Simpson indices with group comparisons.
-- **Beta diversity**: PCoA ordination using Bray-Curtis distance.
-- **Phylogenetic visualization**: tree plots and rendered phylogenies via
-  `ggtree`.
-- **Rarefaction curves**: assessment of sequencing depth sufficiency.
-- **Core microbiome identification**: detection of taxa consistently present
-  across samples at user-defined abundance and prevalence thresholds.
-- **Correlation networks**: visualization of taxon co-occurrence patterns.
-- **Sample clustering**: hierarchical clustering and dendrogram visualization.
+  `metacoder` heat trees of community composition at user-selected
+  taxonomic levels.
+- **Alpha diversity**: seven ecological indices (observed richness, Chao1,
+  ACE, Shannon, Simpson, inverse Simpson, Fisher's alpha), rarefaction
+  curves, and group-level comparisons using the Kruskal-Wallis or Friedman
+  test, selected automatically depending on whether the experimental design
+  is independent-groups or complete blocked/repeated-measures.
+- **Beta diversity and multivariate analysis**: PCoA, NMDS, RDA, and CCA
+  ordination using Bray-Curtis, Jaccard, weighted/unweighted UniFrac, or
+  Euclidean distance, with PERMANOVA for group-level comparisons.
+- **Differential abundance analysis**: taxon-level Kruskal-Wallis or
+  Friedman tests with Benjamini-Hochberg false-discovery-rate correction,
+  reported as volcano plots and results tables.
+- **Phylogenetic visualization**: rectangular, circular, fan, and radial
+  tree layouts via `ggtree`.
+- **Core microbiome identification**: detection of taxa consistently
+  present across samples at user-defined abundance and prevalence
+  thresholds.
+- **Compositional data analysis**: centered log-ratio (CLR) transformation
+  with associated ordination and distribution visualizations.
+- **Co-occurrence networks and clustering**: taxon co-occurrence networks,
+  CLR-transformed abundance heatmaps, and hierarchical clustering with
+  dendrograms.
 
-The application is Dockerized for reproducible deployment and ships with
-example datasets (skin and IBD microbiome data) so new users can explore its
-functionality before uploading their own data.
+The application runs entirely locally and ships with two example amplicon
+datasets (human skin and inflammatory bowel disease microbiome data) so new
+users can explore its functionality before uploading their own data.
 
 # Research impact statement
 
 `CanisLupus 2.0` has been used to analyze gut microbiome data for the Fit Gut
-Lab at George Washington University and formed the basis of the author's
-thesis research. The software received first place at the George Washington
+Lab at George Washington University and formed the basis of the first
+author's (P.Y.A.) thesis research. The software received first place at the George Washington
 University Open Source Software Awards, was presented at the GW Open Source
 Program Office (OSPO) Conference in 2026, and was accepted as a poster
 presentation at the Intelligent Systems for Molecular Biology (ISMB) 2026
@@ -109,16 +153,18 @@ Computational Biology, in Washington, D.C.
 
 # AI usage disclosure
 
-The application code for `CanisLupus 2.0` was written entirely by the author
-without the use of AI coding assistants. AI assistance (Claude, Anthropic) was
-used to help draft supporting project documentation for this submission,
-including this paper, `CITATION.cff`, `CONTRIBUTING.md`, and scaffolding for
-the automated test suite; all AI-assisted content was reviewed and edited by
-the author before inclusion.
+The application code for `CanisLupus 2.0` was written entirely by the first
+author (P.Y.A.) without the use of AI coding assistants. Claude Sonnet 5
+(Anthropic) was used to help draft and revise supporting project
+documentation for this submission — this paper, `CITATION.cff`,
+`CONTRIBUTING.md`, `README.md`, and scaffolding for the automated test
+suite — through copy-editing, drafting, and test scaffolding. All
+AI-assisted output was reviewed, edited, and validated by the authors, who
+made all core design and content decisions, before inclusion.
 
 # Acknowledgements
 
-The author thanks the George Washington University Department of Biostatistics
+The authors thank the George Washington University Department of Biostatistics
 and Bioinformatics, and the Fit Gut Lab, for support during the development and
 research application of this software.
 

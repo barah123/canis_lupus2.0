@@ -6,7 +6,31 @@ authors:
   - family-names: Appiah
     given-names: "Philip Yamoah"
     orcid: "https://orcid.org/0009-0002-0706-2506"
-    affiliation: "Department of Biostatistics and Bioinformatics, George Washington University"
+    affiliation: "Department of Biostatistics and Bioinformatics, Computational Biology Institute, Milken Institute School of Public Health, The George Washington University, Washington, DC, 20052"
+  - family-names: Fadaq
+    given-names: "Alaa"
+    orcid: "https://orcid.org/0009-0008-2635-8912"
+    affiliation: "Department of Biostatistics and Bioinformatics, Computational Biology Institute, Milken Institute School of Public Health, The George Washington University, Washington, DC, 20052"
+  - family-names: "De Torres Ensenat"
+    given-names: "Clara"
+    orcid: "https://orcid.org/0009-0003-6851-0146"
+    affiliation: "Department of Exercise and Nutrition Sciences, Milken Institute School of Public Health, The George Washington University, Washington, DC, 20052"
+  - family-names: "Banda-Arnold"
+    given-names: "Elizabeth"
+    orcid: "https://orcid.org/0009-0002-5004-4944"
+    affiliation: "Department of Biostatistics and Bioinformatics, Computational Biology Institute, Milken Institute School of Public Health, The George Washington University, Washington, DC, 20052"
+  - family-names: "Pérez-Losada"
+    given-names: "Marcos"
+    orcid: "https://orcid.org/0000-0002-2585-4657"
+    affiliation: "Department of Biostatistics and Bioinformatics, Computational Biology Institute, Milken Institute School of Public Health, The George Washington University, Washington, DC, 20052"
+  - family-names: "Ortega-Santos"
+    given-names: "Carmen P."
+    orcid: "https://orcid.org/0000-0002-0071-1190"
+    affiliation: "Department of Exercise and Nutrition Sciences, Milken Institute School of Public Health, The George Washington University, Washington, DC, 20052"
+  - family-names: Crandall
+    given-names: "Keith A."
+    orcid: "https://orcid.org/0000-0002-0836-3389"
+    affiliation: "Department of Biostatistics and Bioinformatics, Computational Biology Institute, Milken Institute School of Public Health, The George Washington University, Washington, DC, 20052"
 repository-code: "https://github.com/barah123/canis_lupus2.0"
 license: MIT
 version: 2.0.0
