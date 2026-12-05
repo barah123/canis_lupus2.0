@@ -138,8 +138,10 @@ provided. Key features include:
   dendrograms.
 
 The application runs entirely locally and ships with two example amplicon
-datasets (human skin and inflammatory bowel disease microbiome data) so new
-users can explore its functionality before uploading their own data.
+datasets so new users can explore its functionality before uploading their
+own data: a human skin microbiome dataset generated through a published
+project-based-learning genomics activity involving two of the co-authors
+[@perezlosada2020grandma], and an inflammatory bowel disease dataset.
 
 # Research impact statement
 

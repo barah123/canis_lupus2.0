@@ -115,7 +115,7 @@ You can run the app locally through R:
 
 | Dataset | Folder | Data type | Notes |
 |---|---|---|---|
-| Human skin microbiome | `skin_data/` | Amplicon (ASV table) | Body-site comparison, used for validation |
+| Human skin microbiome | `skin_data/` | Amplicon (ASV table) | Body-site comparison, used for validation; generated through the "Grandma Hypothesis" project-based learning activity (Pérez-Losada et al., 2020) |
 | Inflammatory bowel disease (IBD) | `IBD_data/` | Amplicon (ASV table) | Includes a phylogenetic tree |
 
 4. Upload data on the Data Upload & QC tab:
@@ -161,6 +161,8 @@ If you use CanisLupus2.0 in your work, please cite the software release:
 
 ---
 ## Reference List
+
+Pérez-Losada, M., Crandall, K. M., & Crandall, K. A. (2020). Testing the "Grandma Hypothesis": Characterizing skin microbiome diversity as a project-based learning approach to genomics. Journal of Microbiology & Biology Education, 21(1). https://doi.org/10.1128/jmbe.v21i1.2019
 
 Gotschlich, E. C., Colbert, R. A., & Gill, T. (2019). Methods in microbiome research: Past, present, and future. Best Practice & Research Clinical Rheumatology, 33(6), Article 101498. https://doi.org/10.1016/j.berh.2020.101498
 
