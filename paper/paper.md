@@ -163,11 +163,9 @@ Computational Biology, in Washington, D.C.
 The application code for `CanisLupus 2.0` was written entirely by the first
 two authors (P.Y.A. and A.F.) without the use of AI coding assistants.
 Claude Sonnet 5 (Anthropic) was used to help draft and revise supporting
-project documentation for this submission, including this paper,
-`CITATION.cff`, `CONTRIBUTING.md`, `README.md`, and scaffolding for the
-automated test suite, through copy-editing, drafting, and test scaffolding.
-All AI-assisted output was reviewed, edited, and validated by the authors, who
-made all core design and content decisions, before inclusion.
+project documentation and this paper. All AI-assisted output was reviewed,
+validated, and approved by the authors, who made all core design and
+content decisions, before inclusion.
 
 # Acknowledgements
 
