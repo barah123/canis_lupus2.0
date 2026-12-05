@@ -65,13 +65,14 @@ summaries alone) or require submitting data to a third-party server, raising dat
 privacy concerns for unpublished or sensitive datasets.
 
 `CanisLupus 2.0` addresses this gap by (1) supporting a broad set of standard
-exploratory and statistical analyses — preprocessing, taxonomic profiling,
-alpha and beta diversity with PERMANOVA, differential abundance testing with
-false-discovery-rate correction, compositional data analysis, phylogenetic
-visualization, rarefaction, core microbiome identification, and co-occurrence
-network analysis — in a single interface, with automatic selection between
-independent-groups and repeated-measures statistical tests depending on the
-experimental design; (2) running entirely on the user's own device, with no
+exploratory and statistical analyses in a single interface, including
+preprocessing, taxonomic profiling, alpha and beta diversity with
+PERMANOVA, differential abundance testing with false-discovery-rate
+correction, compositional data analysis, phylogenetic visualization,
+rarefaction, core microbiome identification, and co-occurrence network
+analysis, with automatic selection between independent-groups and
+repeated-measures statistical tests depending on the experimental design;
+(2) running entirely on the user's own device, with no
 server upload, so data never needs to leave the user's institution; and
 (3) requiring no R programming knowledge to operate, while remaining fully
 open source so computationally inclined users can extend or audit the
@@ -160,12 +161,12 @@ Computational Biology, in Washington, D.C.
 # AI usage disclosure
 
 The application code for `CanisLupus 2.0` was written entirely by the first
-two authors (P.Y.A. and A.F.) without the use of AI coding assistants. Claude Sonnet 5
-(Anthropic) was used to help draft and revise supporting project
-documentation for this submission — this paper, `CITATION.cff`,
-`CONTRIBUTING.md`, `README.md`, and scaffolding for the automated test
-suite — through copy-editing, drafting, and test scaffolding. All
-AI-assisted output was reviewed, edited, and validated by the authors, who
+two authors (P.Y.A. and A.F.) without the use of AI coding assistants.
+Claude Sonnet 5 (Anthropic) was used to help draft and revise supporting
+project documentation for this submission, including this paper,
+`CITATION.cff`, `CONTRIBUTING.md`, `README.md`, and scaffolding for the
+automated test suite, through copy-editing, drafting, and test scaffolding.
+All AI-assisted output was reviewed, edited, and validated by the authors, who
 made all core design and content decisions, before inclusion.
 
 # Acknowledgements
