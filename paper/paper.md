@@ -154,7 +154,7 @@ Computational Biology, in Washington, D.C.
 # AI usage disclosure
 
 The application code for `CanisLupus 2.0` was written entirely by the first
-author (P.Y.A.) without the use of AI coding assistants. Claude Sonnet 5
+two authors (P.Y.A. and A.F.) without the use of AI coding assistants. Claude Sonnet 5
 (Anthropic) was used to help draft and revise supporting project
 documentation for this submission — this paper, `CITATION.cff`,
 `CONTRIBUTING.md`, `README.md`, and scaffolding for the automated test
