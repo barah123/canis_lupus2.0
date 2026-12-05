@@ -45,8 +45,9 @@ and shotgun metagenomic sequencing to characterize microbial community compositi
 and structure across sample groups. While these data types are common, downstream
 analysis typically requires combining multiple specialized R packages with
 substantial custom scripting, creating a barrier for researchers without a
-programming background. `CanisLupus 2.0` is an R Shiny web application that
-provides an integrated, no-code interface for a standard microbiome exploratory
+programming background. `CanisLupus 2.0` is an R Shiny application that runs
+on the user's local machine, providing an integrated, no-code interface for
+a standard microbiome exploratory
 analysis workflow: users upload amplicon sequence variant/OTU tables or shotgun
 taxonomic profiles, along with taxonomy tables, sample metadata, and phylogenetic
 trees, and the application handles preprocessing and interactive visualization
